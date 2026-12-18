@@ -84,6 +84,9 @@ cd Dr.Motor
 
 ### 3. Configuración del Backend
 
+Consultar [Configuración de firma y rotación pendiente (D01)](SEGURIDAD_CONFIGURACION.md).
+Copiar `.env.example` para instalaciones nuevas; el archivo `.env` local permanece ignorado.
+
 ```bash
 # Crear un entorno virtual aislado
 python -m venv venv
